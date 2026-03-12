@@ -15,13 +15,13 @@ struct ContentView: View {
         TabView {
             InfoView(titleOn: titleOn)
                 .tabItem {
-                    Image(systemName: "cat")
-                    Text("Кошечки")
+                    Image(systemName: "photo.on.rectangle")
+                    Text("Коллекция")
                 }
-            HelloView()
+            CatAnimationsView()
                 .tabItem {
-                    Image(systemName: "hand.wave")
-                    Text("Привет!")
+                    Image(systemName: "play.rectangle")
+                    Text("Анимации")
                 }
             SettingsView(titleOn: $titleOn)
                 .tabItem {
