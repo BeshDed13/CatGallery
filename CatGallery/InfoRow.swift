@@ -21,7 +21,3 @@ struct InfoRow: View {
         }
     }
 }
-
-#Preview {
-    InfoRow(post: posts[0])
-}

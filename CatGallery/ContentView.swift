@@ -8,9 +8,12 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    @AppStorage("titleOn") private var titleOn = true
+    
     var body: some View {
         TabView {
-            InfoView()
+            InfoView(titleOn: titleOn)
                 .tabItem {
                     Image(systemName: "cat")
                     Text("Кошечки")
@@ -20,7 +23,7 @@ struct ContentView: View {
                     Image(systemName: "hand.wave")
                     Text("Привет!")
                 }
-            SettingsView()
+            SettingsView(titleOn: $titleOn)
                 .tabItem {
                     Image(systemName: "gear")
                     Text("Настройки")

@@ -9,16 +9,23 @@ import SwiftUI
 
 struct SettingsView: View {
     
+    @Environment(\.colorScheme) var colorScheme
+    
     @State private var notificationEnabled = true
-    @State private var selectedTheme = 0
+    
+    @Binding var titleOn: Bool
     
     var body: some View {
         Form {
             Section(header: Text("Основные")) {
+                Text(colorScheme == .dark ? "Темная тема активна" : "Светлая тема активна")
                 Toggle("Уведомления", isOn: $notificationEnabled)
-                Picker("Тема", selection: $selectedTheme) {
-                    Text("Светлая тема").tag(0)
-                    Text("Темная тема").tag(1)
+            }
+            Section {
+                Toggle("Заголовок на первом экране", isOn: $titleOn)
+                
+                if titleOn {
+                    Text("Заголовок на первом экране активен")
                 }
             }
         }

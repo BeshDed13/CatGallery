@@ -29,6 +29,3 @@ struct InfoDetails: View {
     }
 }
 
-#Preview {
-    InfoDetails(post: posts[0])
-}

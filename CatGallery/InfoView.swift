@@ -8,6 +8,9 @@
 import SwiftUI
 
 struct InfoView: View {
+    
+    var titleOn: Bool
+    
     var body: some View {
         NavigationView {
             List(posts) { post in
@@ -15,11 +18,8 @@ struct InfoView: View {
                     InfoRow(post: post)
                 }
             }
-            .navigationTitle(Text("Кошечки"))
+            .navigationTitle(titleOn ? "Кошечки" : "")
         }
     }
 }
 
-#Preview {
-    InfoView()
-}
