@@ -8,15 +8,26 @@
 import SwiftUI
 
 struct ContentView: View {
+    
+    @AppStorage("titleOn") private var titleOn = true
+    
     var body: some View {
-        TabView() {
-            VStack {
-                Image(systemName: "globe")
-                    .imageScale(.large)
-                    .foregroundStyle(.tint)
-                Text("Hello, world!")
-            }
-            .padding()
+        TabView {
+            InfoView(titleOn: titleOn)
+                .tabItem {
+                    Image(systemName: "photo.on.rectangle")
+                    Text("Коллекция")
+                }
+            CatAnimationsView()
+                .tabItem {
+                    Image(systemName: "play.rectangle")
+                    Text("Анимации")
+                }
+            SettingsView(titleOn: $titleOn)
+                .tabItem {
+                    Image(systemName: "gear")
+                    Text("Настройки")
+                }
         }
     }
 }

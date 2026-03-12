@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0ACEBD8E2F631EA8008F1574 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 0ACEBD8D2F631EA8008F1574 /* Lottie */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0ACEBD6E2F62FB9E008F1574 /* CatGallery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CatGallery.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0ACEBD8E2F631EA8008F1574 /* Lottie in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = CatGallery;
 			packageProductDependencies = (
+				0ACEBD8D2F631EA8008F1574 /* Lottie */,
 			);
 			productName = CatGallery;
 			productReference = 0ACEBD6E2F62FB9E008F1574 /* CatGallery.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 0ACEBD652F62FB9E008F1574;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0ACEBD8C2F631EA8008F1574 /* XCRemoteSwiftPackageReference "lottie-spm" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0ACEBD6F2F62FB9E008F1574 /* Products */;
 			projectDirPath = "";
@@ -328,6 +337,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0ACEBD8C2F631EA8008F1574 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-spm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0ACEBD8D2F631EA8008F1574 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0ACEBD8C2F631EA8008F1574 /* XCRemoteSwiftPackageReference "lottie-spm" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0ACEBD662F62FB9E008F1574 /* Project object */;
 }
