@@ -9,14 +9,22 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        TabView() {
-            VStack {
-                Image(systemName: "globe")
-                    .imageScale(.large)
-                    .foregroundStyle(.tint)
-                Text("Hello, world!")
-            }
-            .padding()
+        TabView {
+            InfoView()
+                .tabItem {
+                    Image(systemName: "cat")
+                    Text("Кошечки")
+                }
+            HelloView()
+                .tabItem {
+                    Image(systemName: "hand.wave")
+                    Text("Привет!")
+                }
+            SettingsView()
+                .tabItem {
+                    Image(systemName: "gear")
+                    Text("Настройки")
+                }
         }
     }
 }
