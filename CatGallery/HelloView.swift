@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct HeloView: View {
+struct HelloView: View {
     var body: some View {
         Text("Hello, world!")
     }
